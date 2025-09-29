@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS bikeinventory;
+
+USE bikeinventory;
+
+CREATE TABLE IF NOT EXISTS bicycles (
+  id BIGINT PRIMARY KEY AUTO_INCREMENT,
+  color VARCHAR(255),
+  tipo VARCHAR(255)
+);
